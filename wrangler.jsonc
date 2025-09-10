@@ -1,0 +1,16 @@
+{
+  "compatibility_date": "2025-04-01",
+  "main": "src/index.ts",
+  "name": "pictunesapi-openapi",
+  "upload_source_maps": true,
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "pictunesapi-fastapi-db",
+      "database_id": "fc6a401b-7ced-4ba2-9030-61366ca36f5e"
+    }
+  ]
+}
